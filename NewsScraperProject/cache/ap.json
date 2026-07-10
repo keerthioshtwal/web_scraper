@@ -1,0 +1,143 @@
+[
+  {
+    "headline": "US and Iran exchange intensifying fire across Mideast, threatening ceasefire deal",
+    "source": "AP News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:05.355602+00:00",
+    "category": "General",
+    "link": "https://apnews.com/article/iran-us-israel-war-oil-july-9-2026-0472764b119d7aa204de4f7f5e44a9bf",
+    "summary": "Latest headline fetched from the live feed.",
+    "entities": [],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=apnews.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "A bitterly divided Iran grapples with Khamenei\u2019s legacy as he is laid to rest",
+    "source": "AP News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:06.280004+00:00",
+    "category": "General",
+    "link": "https://apnews.com/article/iran-war-khamenei-politics-religion-society-a9e0405878db8266e1965d7c0b396243",
+    "summary": "The funeral for Iran's supreme leader, Ayatollah Ali Khamenei, was designed to showcase unity in a country that is bitterly split over his decades-long rule.",
+    "entities": [
+      {
+        "name": "Ayatollah Ali Khamenei",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=apnews.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "The Bayeux Tapestry is at the British Museum after a secret journey from France",
+    "source": "AP News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:07.082069+00:00",
+    "category": "General",
+    "link": "https://apnews.com/article/bayeux-tapestry-british-museum-london-b62ee313ab3d4a2e00635587b84a4fbe",
+    "summary": "The Bayeux Tapestry has returned to England for the first time in nearly 1,000 years. The priceless medieval artwork arrived at the British Museum on Friday after a high-security journey from France, carried out in secret.",
+    "entities": [
+      {
+        "name": "British Museum",
+        "type": "Person"
+      },
+      {
+        "name": "France The Bayeux Tapestry",
+        "type": "Place"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=apnews.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "China braces for a powerful typhoon after a week of deadly storms",
+    "source": "AP News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:07.894449+00:00",
+    "category": "General",
+    "link": "https://apnews.com/article/typhoon-bavi-taiwan-china-japan-b24529aa2b014bf55a6d7fecc4172e6b",
+    "summary": "A powerful typhoon is heading toward China's east coast. It's the latest in a series of deadly storms that have claimed 50 lives this week in other parts of the country.",
+    "entities": [],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=apnews.com",
+    "sentiment": "negative"
+  },
+  {
+    "headline": "A shoe factory fire that killed 28 highlights China\u2019s persisting worker safety risks",
+    "source": "AP News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:08.865792+00:00",
+    "category": "General",
+    "link": "https://apnews.com/article/china-fire-shoe-factory-safety-f6999ee3e299294f62e36668b0414302",
+    "summary": "Authorities are investigating a blaze at a shoe factory in southeastern China's Fujian province that killed 28 people, raising renewed concern over worker safety.",
+    "entities": [],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=apnews.com",
+    "sentiment": "negative"
+  },
+  {
+    "headline": "US launches new airstrikes on Iran, with Tehran firing back at 3 Gulf Arab states",
+    "source": "AP News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:09.956696+00:00",
+    "category": "General",
+    "link": "https://apnews.com/article/iran-us-israel-war-oil-july-8-2026-fee04dcea661c08de12c04914ff2751b",
+    "summary": "The United States launched new airstrikes against Iran early Thursday, and Tehran responded by hitting Bahrain, Kuwait and Qatar in crossfire that again threatened an interim deal intended to help end the war.",
+    "entities": [
+      {
+        "name": "Gulf Arab",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=apnews.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Bonnie Tyler, who topped the charts with epic \u2018Total Eclipse of the Heart,\u2019 has died at 75",
+    "source": "AP News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:11.050801+00:00",
+    "category": "General",
+    "link": "https://apnews.com/article/bonnie-tyler-singer-died-11b043ebdb4fa946daa42aad804ce4a1",
+    "summary": "Latest headline fetched from the live feed.",
+    "entities": [
+      {
+        "name": "Bonnie Tyler",
+        "type": "Person"
+      },
+      {
+        "name": "Total Eclipse",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=apnews.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Trump says US will give Ukraine license to produce Patriot defense systems",
+    "source": "AP News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:12.196149+00:00",
+    "category": "General",
+    "link": "https://apnews.com/article/nato-trump-iran-ukraine-turkey-d393e8ef6103e32c984c4337a82930b1",
+    "summary": "President Donald Trump has announced at a NATO summit in Turkey that the U.S. will allow Ukraine to manufacture Patriot air defense systems.",
+    "entities": [
+      {
+        "name": "NATO",
+        "type": "Org"
+      },
+      {
+        "name": "President Donald Trump",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=apnews.com",
+    "sentiment": "neutral"
+  }
+]

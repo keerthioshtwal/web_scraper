@@ -1,0 +1,222 @@
+[
+  {
+    "headline": "Global Health",
+    "source": "NPR",
+    "publication_time": "2026-07-10 06:53 UTC",
+    "publication_timestamp": "2026-07-10T06:53:49.532054+00:00",
+    "category": "General",
+    "link": "https://www.npr.org/sections/global-health/",
+    "summary": "Health workers interact at the Evangelical Medical Center, in Bunia, eastern Congo, Friday, July 3, 2026, where Ebola clinical trials are scheduled to take place. Dirole Lotsima Dieudonne/AP hide caption\nJuly 10, 2026 \u2022 New suspected cases of Ebola have been reported in parts of Congo that were previously unaffected, the government said, signaling the continued spread of the disease beyond the epicenter in Ituri.",
+    "entities": [
+      {
+        "name": "AP",
+        "type": "Org"
+      },
+      {
+        "name": "Dirole Lotsima Dieudonne",
+        "type": "Person"
+      },
+      {
+        "name": "Evangelical Medical Center",
+        "type": "Person"
+      },
+      {
+        "name": "Global Health Health",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.npr.org",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Soccer Edition",
+    "source": "NPR",
+    "publication_time": "2026-07-10 06:53 UTC",
+    "publication_timestamp": "2026-07-10T06:53:52.483809+00:00",
+    "category": "General",
+    "link": "https://www.npr.org/series/g-s1-98388/soccer-edition",
+    "summary": "France forward Kylian Mbappe celebrates scoring his team's first goal during the World Cup quarterfinal against Morocco in Foxborough, Mass. Odd Andersen/AFP via Getty Images hide caption\nJuly 9, 2026 \u2022 Morocco was no match for France, which lost 2-0.",
+    "entities": [
+      {
+        "name": "AFP",
+        "type": "Org"
+      },
+      {
+        "name": "Getty Images",
+        "type": "Person"
+      },
+      {
+        "name": "Kylian Mbappe",
+        "type": "Person"
+      },
+      {
+        "name": "Odd Andersen",
+        "type": "Person"
+      },
+      {
+        "name": "Soccer Edition France",
+        "type": "Place"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.npr.org",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "State of the World from NPR",
+    "source": "NPR",
+    "publication_time": "2026-07-10 06:53 UTC",
+    "publication_timestamp": "2026-07-10T06:53:54.770821+00:00",
+    "category": "General",
+    "link": "https://www.npr.org/podcasts/510366/state-of-the-world",
+    "summary": "Anas Baba/ NPR hide caption\nJuly 9, 2026 \u2022 The Gaza strip has been split in half ever since the U.S.-brokered ceasefire went into effect in October, 2025. Israel\u2019s military occupies the east and 2 million Palestinians are squeezed into the remaining half along Gaza\u2019s western coast.",
+    "entities": [
+      {
+        "name": "Anas Baba",
+        "type": "Person"
+      },
+      {
+        "name": "NPR",
+        "type": "Org"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.npr.org",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Up First Newsletter",
+    "source": "NPR",
+    "publication_time": "2026-07-10 06:53 UTC",
+    "publication_timestamp": "2026-07-10T06:53:56.753398+00:00",
+    "category": "General",
+    "link": "https://www.npr.org/series/1180232252/up-first-newsletter",
+    "summary": "Senate candidate Graham Platner speaks to voters at a town hall at the Elks Lodge 188 on June 7, 2026 in Portland, Maine. Laura Brett/Getty Images hide caption\nJuly 9, 2026 \u2022 Democrat Graham Platner ended his bid last night for U.S.",
+    "entities": [
+      {
+        "name": "Democrat Graham Platner",
+        "type": "Person"
+      },
+      {
+        "name": "Elks Lodge",
+        "type": "Person"
+      },
+      {
+        "name": "Getty Images",
+        "type": "Person"
+      },
+      {
+        "name": "Graham Platner",
+        "type": "Person"
+      },
+      {
+        "name": "Laura Brett",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.npr.org",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Wild Card with Rachel Martin",
+    "source": "NPR",
+    "publication_time": "2026-07-10 06:53 UTC",
+    "publication_timestamp": "2026-07-10T06:53:58.511590+00:00",
+    "category": "General",
+    "link": "https://www.npr.org/podcasts/510379/wild-card-with-rachel-martin",
+    "summary": "July 9, 2026 \u2022 Terry Tempest Williams often writes about what is easy to overlook \u2013 the \u201choly ordinary\u201d as she calls it. She talks to Rachel about why women with big ideas get labeled \u201ccrazy\u201d and how she tries to emulate her late mother.",
+    "entities": [
+      {
+        "name": "Rachel Martin July",
+        "type": "Person"
+      },
+      {
+        "name": "Terry Tempest Williams",
+        "type": "Person"
+      },
+      {
+        "name": "Wild Card",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.npr.org",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Ebola death toll reaches 600, as new cases suspected in other parts of Congo",
+    "source": "NPR",
+    "publication_time": "2026-07-10 06:53 UTC",
+    "publication_timestamp": "2026-07-10T06:53:58.936956+00:00",
+    "category": "General",
+    "link": "https://www.npr.org/2026/07/10/g-s1-132930/ebola-outbreak-congo",
+    "summary": "Dirole Lotsima Dieudonne/AP hide caption\nKINSHASA, Congo \u2014 New suspected cases of Ebola have been reported in parts of Congo that were previously unaffected, the government said Thursday, as the death toll in the country's latest Ebola outbreak reached 600. The report said one of the two suspected cases in Tshopo was linked to the Nia-Nia health zone in Ituri province, where the first cases were reported, while the other case \"has no apparent geographical connection to known outbreaks.\" Authorities were investigating.",
+    "entities": [
+      {
+        "name": "AP",
+        "type": "Org"
+      },
+      {
+        "name": "Congo Dirole Lotsima Dieudonne",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.npr.org",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "U.S. and Iran exchange intensifying fire across Mideast, threatening ceasefire deal",
+    "source": "NPR",
+    "publication_time": "2026-07-10 06:53 UTC",
+    "publication_timestamp": "2026-07-10T06:54:00.387379+00:00",
+    "category": "General",
+    "link": "https://www.npr.org/2026/07/10/g-s1-132927/us-iran-war",
+    "summary": "said the strikes were intended to \"further degrade\" Iran's ability \"to threaten freedom of navigation\" in the strait, through which a fifth of the world's traded oil and natural gas passed before the war began with U.S. State media reported a strike on a railway bridge in Iran's northeastern Golestan province, and the Revolutionary Guard said two bridges were attacked on the route to Mashhad, where tens of thousands of mourners thronged wide boulevards during the final funeral procession for Khamenei on Thursday.",
+    "entities": [
+      {
+        "name": "Revolutionary Guard",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.npr.org",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "President Trump cleans house at the bipartisan Election Assistance Commission",
+    "source": "NPR",
+    "publication_time": "2026-07-10 06:53 UTC",
+    "publication_timestamp": "2026-07-10T06:54:02.025464+00:00",
+    "category": "General",
+    "link": "https://www.npr.org/2026/07/09/nx-s1-5887690/trump-election-assistance-commission",
+    "summary": "\"Purging commissioners just months before the midterm elections and further gutting support for our state and local elections officials is a blatant part of his plan to politicize our elections and enable more unlawful and dangerous election interference.\"\nMichael Waldman \u2014 president and CEO of the Brennan Center for Justice, which advocates for expanded voting access \u2014 said in his own statement that the dismissals \"are deeply concerning in light of President Trump's relentless efforts to try to interfere in elections.\"\n\"Congress deliberately structured the Election Assistance Commission as a bipartisan agency to help states administer free, fair, and secure elections,\" he said. \"These removals leave the agency without leadership and unable to carry out its major responsibilities.\"\nMatt Weil, vice president of governance at the Bipartisan Policy Center, noted in a statement that the EAC has operated without a quorum for much of its existence, yet he called Trump's dismissals \"unprecedented\" and \"a significant loss for one of the federal government's few institutions explicitly designed around bipartisan governance.\"",
+    "entities": [
+      {
+        "name": "Bipartisan Policy Center",
+        "type": "Person"
+      },
+      {
+        "name": "Brennan Center",
+        "type": "Person"
+      },
+      {
+        "name": "CEO",
+        "type": "Org"
+      },
+      {
+        "name": "EAC",
+        "type": "Org"
+      },
+      {
+        "name": "Election Assistance Commission",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.npr.org",
+    "sentiment": "neutral"
+  }
+]

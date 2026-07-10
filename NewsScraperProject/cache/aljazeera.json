@@ -1,0 +1,139 @@
+[
+  {
+    "headline": "Venezuela\u2019s turn to Israel is about survival, not conviction",
+    "source": "Al Jazeera",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:15.942804+00:00",
+    "category": "General",
+    "link": "https://www.aljazeera.com/opinions/2026/7/10/venezuelas-turn-to-israel-is-about-survival-not-conviction",
+    "summary": "Latest headline fetched from the live feed.",
+    "entities": [],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.aljazeera.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "The Strait of Hormuz is now at the centre of Iranian and US calculus",
+    "source": "Al Jazeera",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:16.135312+00:00",
+    "category": "General",
+    "link": "https://www.aljazeera.com/opinions/2026/7/8/the-strait-of-hormuz-is-now-at-the-centre-of-iranian-and-us-calculus",
+    "summary": "Latest headline fetched from the live feed.",
+    "entities": [],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.aljazeera.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "FIFA World Cup 2026: Ranking the eight quarterfinalists\u2019 chances of glory",
+    "source": "Al Jazeera",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:16.409741+00:00",
+    "category": "General",
+    "link": "https://www.aljazeera.com/sports/2026/7/9/fifa-world-cup-which-quarterfinal-team-has-best-chance-to-win-the-trophy",
+    "summary": "Latest headline fetched from the live feed.",
+    "entities": [
+      {
+        "name": "FIFA",
+        "type": "Org"
+      },
+      {
+        "name": "World Cup",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.aljazeera.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Mbappe levels with Messi as top goal scorer during World Cup quarterfinals",
+    "source": "Al Jazeera",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:16.603620+00:00",
+    "category": "General",
+    "link": "https://www.aljazeera.com/sports/2026/7/8/fifa-world-cup-golden-boot-race-messi-leads-mbappe-haaland-before-quarterfinals",
+    "summary": "Latest headline fetched from the live feed.",
+    "entities": [
+      {
+        "name": "World Cup",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.aljazeera.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "FIFA World Cup 2026: What happened to the beautiful game?",
+    "source": "Al Jazeera",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:16.772370+00:00",
+    "category": "General",
+    "link": "https://www.aljazeera.com/sports/2026/7/9/fifa-world-cup-2026-what-happened-to-the-beautiful-game",
+    "summary": "Latest headline fetched from the live feed.",
+    "entities": [
+      {
+        "name": "FIFA",
+        "type": "Org"
+      },
+      {
+        "name": "World Cup",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.aljazeera.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "\u2018History in the making\u2019: Lord\u2019s set for first-ever women\u2019s Test",
+    "source": "Al Jazeera",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:18.071564+00:00",
+    "category": "General",
+    "link": "https://www.aljazeera.com/sports/2026/7/9/lords-cricket-ground-set-for-first-ever-womens-test-as-england-host-india",
+    "summary": "Latest headline fetched from the live feed.",
+    "entities": [
+      {
+        "name": "Test Latest",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.aljazeera.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Who is Zeynep Sonmez, Wimbledon star with a \u2018Palestine\u2019 watermelon racket?",
+    "source": "Al Jazeera",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:18.607268+00:00",
+    "category": "General",
+    "link": "https://www.aljazeera.com/news/2026/7/9/who-is-zeynep-sonmez-the-wimbledon-with-the-palestine-watermelon-racket",
+    "summary": "Latest headline fetched from the live feed.",
+    "entities": [
+      {
+        "name": "Zeynep Sonmez",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.aljazeera.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "US and Iran halt attacks as mediators rush to get diplomacy back on track",
+    "source": "Al Jazeera",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:19.057040+00:00",
+    "category": "General",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/7/10/iran-war-live-fresh-attacks-on-iran-as-us-says-talks-still-on",
+    "summary": "Latest headline fetched from the live feed.",
+    "entities": [],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.aljazeera.com",
+    "sentiment": "negative"
+  }
+]

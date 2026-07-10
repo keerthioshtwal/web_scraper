@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About | News Scraper</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="{{ url_for('index') }}">NewsPulse</a>
+        <div class="ms-auto">
+          <a class="nav-link d-inline text-white" href="{{ url_for('index') }}">Dashboard</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="card shadow-sm border-0 p-4">
+            <h1 class="h3 fw-bold mb-3">About the Project</h1>
+            <p class="text-muted">This project showcases a modern Flask-based news scraping platform that aggregates and displays headlines from several trusted news websites. It was designed to reflect a polished internship-level application with modular code, responsive UI, and robust error handling.</p>
+            <p class="text-muted">The architecture separates scraping logic, configuration, utilities, and presentation so the system can be extended with additional sources in a straightforward way.</p>
+            <ul>
+              <li>BeautifulSoup for HTML parsing</li>
+              <li>Requests for reliable page fetching</li>
+              <li>Bootstrap 5 for polished layouts</li>
+              <li>CSV export and dashboard analytics</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card shadow-sm border-0 p-4">
+            <h2 class="h5 fw-bold mb-3">Highlights</h2>
+            <ul class="text-muted">
+              <li>Multi-source integration</li>
+              <li>Search and filtering workflows</li>
+              <li>Responsive dashboard experience</li>
+              <li>Professional documentation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer mt-5 py-4 bg-dark text-white">
+      <div class="container text-center">
+        <span>Crafted as a professional internship web application.</span>
+      </div>
+    </footer>
+  </body>
+</html>

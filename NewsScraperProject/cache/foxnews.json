@@ -1,0 +1,262 @@
+[
+  {
+    "headline": "London rocked by unrest after Morocco's World Cup quarterfinal loss to France",
+    "source": "Fox News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:20.780653+00:00",
+    "category": "General",
+    "link": "https://www.foxnews.com/sports/london-descends-disorder-morocco-fans-flood-streets-world-cup-elimination-france",
+    "summary": "(Video: Reuters Marketplace - Anadolu Video.)\nPublic unrest began in parts of London late Thursday night, and it appears Morocco\u2019s exit from the 2026 FIFA World Cup at the hands of France is the reason. KYLIAN MBAPP\u00c9, OUSMANE DEMB\u00c9L\u00c9 FIRE FRANCE INTO WORLD CUP SEMIFINALS WITH WIN OVER MOROCCO\nIt\u2019s unknown what happened to the officer who was down on the asphalt or how he was injured.",
+    "entities": [
+      {
+        "name": "Anadolu Video",
+        "type": "Person"
+      },
+      {
+        "name": "CUP",
+        "type": "Org"
+      },
+      {
+        "name": "FIFA",
+        "type": "Org"
+      },
+      {
+        "name": "FIRE",
+        "type": "Org"
+      },
+      {
+        "name": "FRANCE",
+        "type": "Org"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.foxnews.com",
+    "sentiment": "negative"
+  },
+  {
+    "headline": "Donald Trump Jr reveals his 'biggest question' about Charlie Kirk's murder",
+    "source": "Fox News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:21.250606+00:00",
+    "category": "General",
+    "link": "https://www.foxnews.com/media/donald-trump-jr-argues-charlie-kirk-murder-evidence-puts-conspiracy-theories-rest",
+    "summary": "\"Based on everything that I saw in that courtroom, it's very clear to me that Tyler Robinson did this,\" he said on \" Jesse Watters Primetime .\"\nDONALD TRUMP JR SAYS EVIDENCE IN TYLER ROBINSON PRELIMINARY HEARING 'MORE CUT AND DRY' THAN HE THOUGHT\nThe president's eldest son dismissed \"conspiracy theories\" surrounding Kirk\u2019s death while saying he understands why people could be skeptical. ACCUSED CHARLIE KIRK ASSASSIN TYLER ROBINSON FIGHTS BACK AS PROSECUTORS' SPRAWLING CASE COMES INTO FOCUS\nOREM, UTAH - SEPTEMBER 10: Charlie Kirk speaks at Utah Valley University on September 10, 2025 in Orem, Utah.",
+    "entities": [
+      {
+        "name": "AND",
+        "type": "Org"
+      },
+      {
+        "name": "AS",
+        "type": "Org"
+      },
+      {
+        "name": "BACK",
+        "type": "Org"
+      },
+      {
+        "name": "CASE",
+        "type": "Org"
+      },
+      {
+        "name": "COMES",
+        "type": "Org"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.foxnews.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Slower aging found in people who eat common dairy food, study suggests",
+    "source": "Fox News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:21.555770+00:00",
+    "category": "General",
+    "link": "https://www.foxnews.com/health/eating-common-dairy-food-every-day-may-slow-biological-aging-study-suggests",
+    "summary": "TEST YOURSELF WITH OUR LATEST LIFESTYLE QUIZ\nThis reduction in aging speed happened independently of weight loss , meaning it did not directly correlate with changes in the participants' body mass index or the exact number of exercise sessions they logged. CLICK HERE TO SIGN UP FOR OUR HEALTH NEWSLETTER\nBecause this study combined three distinct factors \u2014 probiotics, diet and exercise \u2014 the authors concluded that the anti-aging benefits cannot be attributed to any single component.",
+    "entities": [
+      {
+        "name": "CLICK",
+        "type": "Org"
+      },
+      {
+        "name": "FOR",
+        "type": "Org"
+      },
+      {
+        "name": "HEALTH",
+        "type": "Org"
+      },
+      {
+        "name": "HERE",
+        "type": "Org"
+      },
+      {
+        "name": "LATEST",
+        "type": "Org"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.foxnews.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Critics call new Disney remake proof of 'rot at the core' of the studio",
+    "source": "Fox News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:21.988302+00:00",
+    "category": "General",
+    "link": "https://www.foxnews.com/media/disney-faces-box-office-shipwreck-moana-remake-track-follow-snow-white-bottom",
+    "summary": "(Monica Schipper/GA/The Hollywood Reporter via Getty Images)\nWhile the score has since increased to 39%, it remains one of the studio\u2019s lowest-rated adaptations, sitting just above 2022\u2019s \"Pinocchio\" and tied with the 39% scored by \"Snow White.\"\nCritics have questioned why the film was made in the first place, with the original animated version of \"Moana\" debuting less than a decade ago and its sequel premiering just two years ago in 2024. A reviewer for the San Francisco Chronicle called the film a simple \"money grab,\" adding, \"What\u2019s a real head-scratcher is how it can feel so lifeless with real people as compared to the animated original.\"\nCHRISTOPHER NOLAN'S 'THE ODYSSEY' GETS OVERWHELMINGLY NEGATIVE REACTIONS AFTER CONTROVERSIAL CASTING CHOICES\nThe Daily Telegraph (U.K.) gave the film two out of five stars, writing that the final product felt as if it were created by artificial intelligence.",
+    "entities": [
+      {
+        "name": "AFTER",
+        "type": "Org"
+      },
+      {
+        "name": "GA",
+        "type": "Org"
+      },
+      {
+        "name": "GETS",
+        "type": "Org"
+      },
+      {
+        "name": "Getty Images",
+        "type": "Person"
+      },
+      {
+        "name": "Monica Schipper",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.foxnews.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Florida man calls police about 1987 murder case \u2014 then gets arrested",
+    "source": "Fox News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:22.405371+00:00",
+    "category": "General",
+    "link": "https://www.foxnews.com/us/florida-man-contacted-police-1987-killing-arrested-connection-cold-case",
+    "summary": "OHIO COLD CASE REPORTEDLY SOLVED AS MAN IS CHARGED IN 1985 HOTEL MURDER LINKED TO GEORGIA CRACKER BARREL CLUE\nGary Edward Glowacz, 70, was arrested and charged with murder in the 1987 killing of Melissa Ellison after contacting authorities saying he had information about the case, according to the Jacksonville Sheriff's Office. NORTH CAROLINA COLD CASE HEATS UP WITH STEPMOTHER ACCUSED OF KILLING MISSING TEEN\nGary Edward Glowacz, 70, was arrested and charged in the 1987 killing of Melissa Ellison after contacting the Jacksonville Sheriff's Office and saying he had information about the case, investigators said.",
+    "entities": [
+      {
+        "name": "AS",
+        "type": "Org"
+      },
+      {
+        "name": "BARREL",
+        "type": "Org"
+      },
+      {
+        "name": "CASE",
+        "type": "Org"
+      },
+      {
+        "name": "CLUE",
+        "type": "Org"
+      },
+      {
+        "name": "COLD",
+        "type": "Org"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.foxnews.com",
+    "sentiment": "negative"
+  },
+  {
+    "headline": "Space chief admits 'we don't know what it is' after capturing mystery imagery",
+    "source": "Fox News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:22.694486+00:00",
+    "category": "General",
+    "link": "https://www.foxnews.com/us/nasa-chief-confirms-agency-unexplained-ufo-imagery-dont-know-what-it-is",
+    "summary": "\"We have captured imagery \u2014 and this is what President Trump is very forward-leaning about \u2014 that, based on the data that we have within that imagery, we don't know what it is,\" he told podcast host Jack Gordon in a June 30 episode. (Reuters)\n\"I think there's a very real possibility we're going to arrive at a conclusion in our lifetime that perhaps there's life everywhere out there and that it isn't as infrequent as it could possibly be,\" he added.",
+    "entities": [
+      {
+        "name": "Jack Gordon",
+        "type": "Person"
+      },
+      {
+        "name": "President Trump",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.foxnews.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Residents sound alarm over In-N-Out as city considers drive-thru ban",
+    "source": "Fox News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:24.095859+00:00",
+    "category": "General",
+    "link": "https://www.foxbusiness.com/economy/california-city-pushes-drive-thru-ban-after-neighbors-sounded-alarm-over-burger-chains-proposed-addition",
+    "summary": "IN-N-OUT TO ENTER NEW MARKET WITH MULTIPLE RESTAURANTS BY YEAR'S END: REPORT\nThe City Council in Culver City, California, passed a 45-day moratorium last month to prohibit permits for new drive-thrus while staff drafted a potential ban. (Reuters/Daniel Cole / Reuters)\nAnother resident, Paul Hewitt, began handing out flyers to his neighbors calling the project a \"terrible idea.\"\nCulver City Councilmember Bubba Fish, who sits on the city\u2019s mobility subcommittee, said the city needs to create \"more walkable, bikeable, safer streets for people of all modes, and drive-throughs are the antithesis of that.\"\nBut opponents of the ban said drive-throughs are an important option for consumers, including people with disabilities and families with children.",
+    "entities": [
+      {
+        "name": "BY",
+        "type": "Org"
+      },
+      {
+        "name": "Culver City",
+        "type": "Place"
+      },
+      {
+        "name": "Culver City Councilmember Bubba Fish",
+        "type": "Org"
+      },
+      {
+        "name": "Daniel Cole",
+        "type": "Person"
+      },
+      {
+        "name": "END",
+        "type": "Org"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.foxbusiness.com",
+    "sentiment": "neutral"
+  },
+  {
+    "headline": "Ali Larter shows off fit figure in cherry-print bikini during Idaho mountain getaway",
+    "source": "Fox News",
+    "publication_time": "2026-07-10 06:54 UTC",
+    "publication_timestamp": "2026-07-10T06:54:24.566381+00:00",
+    "category": "General",
+    "link": "https://www.foxnews.com/entertainment/landman-star-ali-larter-stuns-cherry-print-bikini-during-mountain-getaway",
+    "summary": "'LANDMAN' STAR ALI LARTER WOWS IN 'STUNNING' SELFIES AS SHE SHOWS OFF RUGGED MOUNTAIN LIFESTYLE\nAli Larter embraced mountain life with friends over the holiday weekend. \u2018LANDMAN\u2019 STAR ALI LARTER SHOWS OFF HER TONED ABS IN DARING BRALETTE AND CARGO PANTS LOOK\nAli Larter cooled off with a relaxing float during the holiday weekend.",
+    "entities": [
+      {
+        "name": "ABS",
+        "type": "Org"
+      },
+      {
+        "name": "ALI",
+        "type": "Org"
+      },
+      {
+        "name": "AND",
+        "type": "Org"
+      },
+      {
+        "name": "AS",
+        "type": "Org"
+      },
+      {
+        "name": "Ali Larter",
+        "type": "Person"
+      }
+    ],
+    "image": null,
+    "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.foxnews.com",
+    "sentiment": "neutral"
+  }
+]

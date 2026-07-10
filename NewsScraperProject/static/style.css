@@ -1,0 +1,346 @@
+:root {
+  --primary: #2563eb;
+  --secondary: #111827;
+  --accent: #7c3aed;
+  --surface: #f8fafc;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #f8fbff 0%, #eef2ff 100%);
+  color: #111827;
+}
+
+.navbar-brand {
+  letter-spacing: 0.08em;
+}
+
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1d4ed8, #7c3aed);
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.16), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(255, 255, 255, 0.12), transparent 25%);
+  pointer-events: none;
+}
+
+.eyebrow-label {
+  display: inline-block;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1rem;
+}
+
+.hero-pill-list .badge {
+  background: rgba(255, 255, 255, 0.92);
+  color: #111827;
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.hero-section .lead {
+  max-width: 620px;
+}
+
+.hero-section .btn {
+  min-width: 160px;
+}
+
+.hero-section .btn-dark {
+  background: #111827;
+  border-color: #111827;
+}
+
+.hero-section .btn-outline-light {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.hero-section .btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.feature-panel {
+  background: #eff6ff;
+}
+
+.feature-card {
+  background: white;
+  border-radius: 1.25rem;
+  border: 1px solid #e5e7eb;
+}
+
+.feature-card h3 {
+  font-size: 1.1rem;
+}
+
+.card.shadow-sm {
+  border-radius: 1rem;
+}
+
+.news-thumb {
+  max-height: 160px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.favicon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.sentiment-positive {
+  background: #d1fae5;
+  color: #065f46;
+}
+.sentiment-negative {
+  background: #fee2e2;
+  color: #7f1d1d;
+}
+.sentiment-neutral {
+  background: #eef2ff;
+  color: #1e293b;
+}
+
+/* Dark theme overrides */
+.dark-theme body, .dark-theme .container {
+  background: #0b1220;
+}
+.dark-theme .news-card, .dark-theme .card, .dark-theme .feature-card, .dark-theme .stat-card {
+  background: #0f1724;
+  border-color: #1f2937;
+  color: #e6eef8;
+}
+.dark-theme .text-muted { color: #a3b0c2 !important; }
+.dark-theme .navbar, .dark-theme .footer { background: #071026 !important; }
+.dark-theme .hero-section { background: linear-gradient(135deg, #0b254a, #4b2e7a); }
+.dark-theme .btn-outline-light { color: #fff; border-color: rgba(255,255,255,0.12); }
+
+.stat-card {
+  border-radius: 1rem;
+  background: white;
+  min-height: 120px;
+}
+
+.stat-card .text-muted {
+  color: #6b7280;
+}
+
+footer.footer {
+  border-top: none;
+  background: #111827;
+}
+
+footer.footer span {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.hero-pill-list .badge {
+  background: rgba(255, 255, 255, 0.9);
+  color: #111827;
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.hero-section .lead {
+  max-width: 620px;
+}
+
+.hero-section .btn {
+  min-width: 170px;
+}
+
+.hero-section .btn-dark {
+  background: #111827;
+  border-color: #111827;
+}
+
+.hero-section .btn-outline-light {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.hero-section .btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.card.shadow-sm {
+  border-radius: 1rem;
+}
+
+.card-body a.btn {
+  min-width: 120px;
+}
+
+.stat-card {
+  border-radius: 1rem;
+  background: white;
+  min-height: 120px;
+}
+
+.stat-card .text-muted {
+  color: #6b7280;
+}
+
+footer.footer {
+  border-top: none;
+  background: #111827;
+}
+
+footer.footer span {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.hero-section .display-5,
+.hero-section .lead,
+.hero-section .btn {
+  position: relative;
+  z-index: 1;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(16px);
+  color: #f8fafc;
+}
+
+.glass-card ul li {
+  margin-bottom: 0.85rem;
+}
+
+.glass-card ul li:last-child {
+  margin-bottom: 0;
+}
+
+.btn-primary {
+  background: #111827;
+  border-color: #111827;
+  box-shadow: 0 12px 30px rgba(17, 24, 39, 0.16);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: #0f172a;
+  border-color: #0f172a;
+}
+
+.btn-outline-light {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.stat-card {
+  border-radius: 1rem;
+  background: white;
+  min-height: 120px;
+}
+
+.stat-card .text-muted {
+  color: #6b7280;
+}
+
+.card-body a.btn {
+  min-width: 120px;
+}
+
+footer.footer {
+  border-top: none;
+  background: #111827;
+}
+
+footer.footer span {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.news-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  background: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+}
+
+.news-card h3 {
+  font-size: 1rem;
+  line-height: 1.3;
+  margin-bottom: 0.75rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-word;
+}
+
+.news-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  width: 100%;
+}
+
+.news-card .card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.news-card .card-body p.flex-grow-1 {
+  flex: 1 1 auto;
+  min-height: 1px;
+}
+
+.news-card .card-body .mt-auto {
+  margin-top: auto;
+}
+
+.news-card .news-thumb {
+  max-height: 180px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.stat-card {
+  border-radius: 1rem;
+  background: white;
+}
+
+#scrollTopBtn {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  width: 48px;
+  height: 48px;
+  display: none;
+  z-index: 1000;
+}
+
+.footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
